@@ -1,0 +1,294 @@
+body {
+    background-color: #F8FAFC;
+    padding-top: 90px;
+}
+
+/* ---nav--- */
+nav {
+
+    border-bottom: 1px solid #eeeeee;
+    background-color: rgba(255, 255, 255, 0.942);
+
+
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+nav .logo {
+    background-color: #6034F9;
+    color: white;
+    padding: 15px;
+}
+
+nav h1 {
+    font-size: 24px;
+}
+
+
+nav span {
+    color: #7F22FE;
+}
+
+nav p {
+    font-size: 12px;
+}
+
+nav button {
+    background-color: #6034F9 !important;
+}
+
+nav button:hover {
+    box-shadow: 0 4px 15px #7F22FE;
+    transform: translateY(-3px);
+}
+
+nav .imge {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+
+@media (max-width: 576px) {
+
+    nav h1 {
+        font-size: 18px;
+    }
+
+    .logo {
+        padding: 10px !important;
+    }
+
+    .imge {
+        width: 35px;
+        height: 35px;
+    }
+
+    #addBtn {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* ---main--- */
+
+.card {
+    border: 1px solid #eeeeee;
+}
+
+.card .fa-users {
+    box-shadow: 0 1px 5px #287AFF;
+}
+
+.card .star {
+    box-shadow: 0 1px 5px #FFA500;
+}
+
+.card .heart {
+    box-shadow: 0 1px 5px #F71142;
+    background-color: #F71142;
+}
+
+
+/* ---leftSide--- */
+
+.search-box {
+    border: 1px solid #eeeeee;
+}
+
+.search-box .form-control,
+.search-box .input-group-text {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+.search-box .form-control::placeholder {
+    color: #b0b0b0;
+}
+
+
+
+/* ---rightSide--- */
+
+.rightSide .card {
+    border: 1px solid #eeeeee;
+}
+
+.rightSide .card .contant {
+    margin-top: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 50px;
+}
+
+.rightSide .description {
+    font-size: 12px;
+}
+
+
+.rightSide .card .favorite:hover {
+
+    background-color: #FFF8EC !important;
+
+}
+
+.rightSide .card .favorite:hover .fa-phone {
+    color: white !important;
+    background-color: #00BC7D !important;
+
+}
+
+.rightSide .card .emergency:hover {
+
+    background-color: #FEF1F2 !important;
+
+}
+
+.rightSide .card .emergency:hover .fa-phone {
+    color: white !important;
+    background-color: #FF2056 !important;
+
+}
+
+.rightSide .card .image {
+    height: 40px;
+    width: 40px;
+}
+
+.rightSide .card .favorite p,
+.rightSide .card .favorite span,
+.rightSide .card .emergency p,
+.rightSide .card .emergency span {
+    font-size: 12px;
+}
+
+
+/* ---data card--- */
+.nextImage {
+    height: 50px;
+    width: 50px;
+}
+
+
+.nextImage .badge {
+    width: 15px;
+    height: 15px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nextImage .badge i {
+    font-size: 4px;
+}
+
+.iOne {
+
+    color: #7F22FE;
+    background-color: #EDE9FE;
+
+}
+
+.iOne,
+.iTow,
+.iThree {
+    font-size: 10px;
+}
+
+.num {
+    font-size: 14px;
+}
+
+.card-footer {
+    background-color: #F8FAFC;
+}
+
+.card-footer .fa-envelope {
+
+    color: #7F22FE;
+    background-color: #EDE9FE;
+
+}
+
+.card-footer .fa-pen:hover {
+    color: #4F39F6 !important;
+    background-color: #EEF2FF;
+
+}
+
+.card-footer .fa-trash:hover {
+    color: #EC003F !important;
+    background-color: #FFF1F2;
+
+}
+
+
+
+/* --- */
+.cards {
+    transition: all 0.3s ease;
+}
+
+.cards:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.304);
+}
+
+.cards .badge {
+    font-size: 10px;
+    color: #BB4D00 !important;
+}
+
+
+
+/* ---form--- */
+
+.contact-form form .form-control:focus {
+    border-color: #7F22FE;
+    box-shadow: 0 0 10px rgba(127, 34, 254, 0.4);
+}
+
+.contact-form form .form-select:focus {
+    border-color: #7F22FE;
+    box-shadow: 0 0 10px rgba(127, 34, 254, 0.4);
+}
+
+.contact-form .btn {
+    width: 220px;
+}
+
+.contact-form {
+    margin: auto;
+}
+
+.contact-form .btnTwo {
+    color: white;
+    background-color: #6034F9;
+}
+
+
+/* ---modal--- */
+.modal-body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.modal-body::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+
+/* validation */
+#msgName,
+#msgPhone {
+    font-size: 12px;
+}
